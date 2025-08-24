@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100vh;
+    width: 100vw;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightseagreen;
+}
+
+#container {
+    height: 400px;
+    width: 300px;
+    border-radius: 12px;
+    background-color: white;
+    position: relative;
+}
+
+#container img {
+    object-fit: cover;
+    object-position: bottom;
+    height: 100%;
+    width: 100%;
+    border-radius: 12px;
+}
+
+#container #like-heart {
+    color: white;
+    font-size: 75px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 0;
+    transition: all ease-in 0.3s;
+}
+
+#container .ri-heart-3-fill,
+.ri-chat-1-fill,
+.ri-send-plane-fill {
+    color: white;
+    font-size: 20px;
+    margin: 5px;
+    text-shadow: -1px -1px 0 black, /* top-left */
+    1px -1px 0 black, /* top-right */
+    -1px 1px 0 black, /* bottom-left */
+    1px 1px 0 black;
+}
+
+#container #liked {
+    transition: all ease-in 0.2s;
+}
